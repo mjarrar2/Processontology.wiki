@@ -32,22 +32,10 @@ Link: [ http://goo.gl/WuoX04]( http://goo.gl/WuoX04)
 
 ||||
 |:---|:---:|:----|
-|**Homeomiric**| No| .|
-|**Cumulative**| No| .|
-|**Telic**| No | .|
-|**Instantaneous**| No | .|
-
-.
-
-### Process:
-> The. [Read more..](http://amigo.geneontology.org/amigo/term/GO:0008152)
-
-||||
-|:---|:---:|:----|
 |**Homeomiric**| Yes| every temporal part of a developmental process is a developmental process also.|
 |**Cumulative**| Yes| two processes of development together is a developmental process.|
-|**Telic**| No | No, because it does not have a natural ending.|
-|**Instantaneous**| No | No peak moment, at which we can say the developement is done and before that the developement process was not done.|
+|**Telic**| No |  because it does not have a natural ending.|
+|**Instantaneous**| No | as no peak moment, at which we can say the developement is done and before that the development process was not done.|
 
 .
 
@@ -87,400 +75,210 @@ Link: [ http://goo.gl/WuoX04]( http://goo.gl/WuoX04)
 
 .
 
-### Process:
-> The. [Read more..](http://amigo.geneontology.org/amigo/term/GO:0008152)
+###    Pigmentation:
+> The accumulation of pigment in an organism, tissue or cell, either by increased deposition or by increased number of cells. [Read more..](http://amigo.geneontology.org/amigo/term/GO:0008152)
 
 ||||
 |:---|:---:|:----|
-|**Homeomiric**| No| .|
-|**Cumulative**| No| .|
-|**Telic**| No | .|
-|**Instantaneous**| No | .|
+|**Homeomiric**| No| Cells movement, which is a temporal part, is not a pigmentation.|
+|**Cumulative**| Yes| Two pigmentations together are pigmentation.|
+|**Telic**| No | Pigment can continue accumulation and no point at which the accumulation will naturally stop .|
+|**Instantaneous**| No | No peak moment at which is we considered the accumulation/Pigmentation is done, and before that it is not done.|
 
 .
 
-### Process:
-> The. [Read more..](http://amigo.geneontology.org/amigo/term/GO:0008152)
+###    Cellular component organization or biogenesis:
+> A process that results in the biosynthesis of constituent macromolecules, assembly, arrangement of constituent parts, or disassembly of a cellular component. [Read more..](http://amigo.geneontology.org/amigo/term/GO:0008152)
 
 ||||
 |:---|:---:|:----|
-|**Homeomiric**| No| .|
-|**Cumulative**| No| .|
-|**Telic**| No | .|
-|**Instantaneous**| No | .|
+|**Homeomiric**| No| some parts of a cellular component organization process (e.g. movement of cellular component) is not itself a cellular component organization process .|
+|**Cumulative**| Yes| Two Cellular component organization processes can be combined together and still be called a (i.e., one) cellular component organization.|
+|**Telic**| Yes | it ends naturally when the organization is done.|
+|**Instantaneous**| No | No peak moment, at which we can say the x is done and before that the x process was not done.|
 
 .
 
-### Process:
-> The. [Read more..](http://amigo.geneontology.org/amigo/term/GO:0008152)
+###    Localization:
+> Any process in which a cell, a substance, or a cellular entity, such as a protein complex or organelle, is transported, tethered to or otherwise maintained in a specific location. In the case of substances, localization may also be achieved via selective degradation. [Read more..](http://amigo.geneontology.org/amigo/term/GO:0008152)
 
 ||||
 |:---|:---:|:----|
-|**Homeomiric**| No| .|
-|**Cumulative**| No| .|
-|**Telic**| No | .|
-|**Instantaneous**| No | .|
+|**Homeomiric**| Yes| every part of the transportation of a cell into the same/another specific location is localization.|
+|**Cumulative**| ?! | Two processes of localization/transportation (into a specific location) cannot be summed up.|
+|**Telic**| Yes | it ends naturally when something localized is in a specific place + the first parts of the processes are also localization (homeomeric).|
+|**Instantaneous**| No | No peak moment, at which we can say the localization is done and before that the localization process was not done.|
 
 .
 
-### Process:
-> The. [Read more..](http://amigo.geneontology.org/amigo/term/GO:0008152)
+###    Single-organism Transport:
+> The directed movement of substances (such as macromolecules, small molecules, ions) into, out of or within a cell, or between cells, or within a multicellular organism by means of some agent such as a transporter or pore, involving a single organism. [Read more..](http://amigo.geneontology.org/amigo/term/GO:0008152)
 
 ||||
 |:---|:---:|:----|
-|**Homeomiric**| No| .|
-|**Cumulative**| No| .|
-|**Telic**| No | .|
-|**Instantaneous**| No | .|
+|**Homeomiric**| Yes| every part of the transportation process of something into another location is transportation.|
+|**Cumulative**| ?!| Two transportations of something cannot be summed up or  combined together to become one transportation.|
+|**Telic**| Yes | It has a natural ending (when something is transported at a location) + it's homeomeric.|
+|**Instantaneous**| No | No peak moment, at which we can say the x is done and before that the x process was not done.|
 
 .
 
-### Process:
-> The. [Read more..](http://amigo.geneontology.org/amigo/term/GO:0008152)
+###    Locomotion:
+> Self-propelled movement of a cell or organism from one location to another. [Read more..](http://amigo.geneontology.org/amigo/term/GO:0008152)
 
 ||||
 |:---|:---:|:----|
-|**Homeomiric**| No| .|
-|**Cumulative**| No| .|
-|**Telic**| No | .|
-|**Instantaneous**| No | .|
+|**Homeomiric**| Yes| every part of this movement process is also a self-propelled movement.|
+|**Cumulative**| Yes| The sum of two self-propelled movements is a self-propelled movement.|
+|**Telic**| No | No natural ending, it can continue forever.|
+|**Instantaneous**| No | No peak moment, at which we can say the x is done and before that the x process was not done.|
 
 .
 
-### Process:
-> The. [Read more..](http://amigo.geneontology.org/amigo/term/GO:0008152)
+###    Immune system process:
+> Any process involved in the development or functioning of the immune system, an organismal system for calibrated responses to potential internal or invasive threats. [Read more..](http://amigo.geneontology.org/amigo/term/GO:0008152)
 
 ||||
 |:---|:---:|:----|
-|**Homeomiric**| No| .|
-|**Cumulative**| No| .|
-|**Telic**| No | .|
-|**Instantaneous**| No | .|
+|**Homeomiric**| No| some parts of an immune system process (e.g. detection of a threat) is not itself an immune system process.|
+|**Cumulative**| Yes| Two immune system processes can be combined together and can still be called a (i.e., one) immune system process.|
+|**Telic**| Yes | It has a natural ending (when the threat ends) .|
+|**Instantaneous**| No | No peak moment, at which we can say the x is done and before that the x process was not done.|
 
 .
 
-### Process:
-> The. [Read more..](http://amigo.geneontology.org/amigo/term/GO:0008152)
+###    Biological Regulation:
+> Any process that modulates a measurable attribute of any biological process, quality or function. [Read more..](http://amigo.geneontology.org/amigo/term/GO:0008152)
 
 ||||
 |:---|:---:|:----|
-|**Homeomiric**| No| .|
-|**Cumulative**| No| .|
-|**Telic**| No | .|
-|**Instantaneous**| No | .|
+|**Homeomiric**| No| some parts of the regulation process(e.g. increasing a rate) is not itself a regulation process.|
+|**Cumulative**| ?!| Two regulations process can be combined together can still called one regulation.|
+|**Telic**| ?! | Although it naturally ends when a rate/frequency is reached, but it is not a homeomeric process.|
+|**Instantaneous**| ?! | It has a peak moment (when the targeted frequency rate is reached) + it is not a homomeric process.|
 
 .
 
-### Process:
-> The. [Read more..](http://amigo.geneontology.org/amigo/term/GO:0008152)
+###    Cell Killing:
+> Any process in an organism that results in the killing of its own cells or those of another organism, including in some cases the death of the other organism. [Read more..](http://amigo.geneontology.org/amigo/term/GO:0008152)
 
 ||||
 |:---|:---:|:----|
-|**Homeomiric**| No| .|
-|**Cumulative**| No| .|
-|**Telic**| No | .|
-|**Instantaneous**| No | .|
+|**Homeomiric**| No| some parts of the cell killing (e.g. producing some cytotoxic material) is not itself a cell killing process.|
+|**Cumulative**| No| Two cell killings are two killings, they cannot be summed up to a killing.|
+|**Telic**| No | although it ends when cell die, but it is not a homeomeric process.|
+|**Instantaneous**| Yes |  it has a peak moment (the death process) + it is not homeomeric and.|
 
 .
 
-### Process:
-> The. [Read more..](http://amigo.geneontology.org/amigo/term/GO:0008152)
+###    Signaling:
+> The entirety of a process in which information is transmitted within a biological system. This process begins with an active signal and ends when a cellular response has been triggered. [Read more..](http://amigo.geneontology.org/amigo/term/GO:0008152)
 
 ||||
 |:---|:---:|:----|
-|**Homeomiric**| No| .|
-|**Cumulative**| No| .|
-|**Telic**| No | .|
-|**Instantaneous**| No | .|
+|**Homeomiric**| Yes| Although some parts of a signaling process (e.g. changing the rate or frequency) does not seem to be itself a signaling process, however, since we consider (the entirety) to be a signaling process then we may also look at each part of it to be signaling. i.e., we (consider) it signaling because signaling itself is by consideration.|
+|**Cumulative**| Yes| Two processes of signaling summed up together can be called a signaling process.|
+|**Telic**| Yes | It has a natural ending (when a response is triggered) + its homeomeric.|
+|**Instantaneous**| No | No peak moment, at which we can say the x is done and before that the x process was not done..|
 
 .
 
-### Process:
-> The. [Read more..](http://amigo.geneontology.org/amigo/term/GO:0008152)
+###    Response to Stimulus:
+> Any process that results in a change in state or activity of a cell or an organism (in terms of movement, secretion, enzyme production, gene expression, etc.) as a result of a stimulus. The process begins with detection of the stimulus and ends with a change in state or activity or the cell or organism. [Read more..](http://amigo.geneontology.org/amigo/term/GO:0008152)
 
 ||||
 |:---|:---:|:----|
-|**Homeomiric**| No| .|
-|**Cumulative**| No| .|
-|**Telic**| No | .|
-|**Instantaneous**| No | .|
+|**Homeomiric**| ?!| It depends on the response, some may be homeomeric, others maybe not! At the same time, since we consider a process (e.g. moving a hand) is a response, then also (by consideration) every part of this process is also a response.|
+|**Cumulative**| ?!| A response and another response are two responses, and they do not together make one (e.g., longer) response.|
+|**Telic**| Yes | It has a natural ending (when a change is made).|
+|**Instantaneous**| ?! | No peak moment, at which we can say the x is done and before that the x process was not done.|
 
 .
 
-### Process:
+###    Behavior:
 > The. [Read more..](http://amigo.geneontology.org/amigo/term/GO:0008152)
 
 ||||
 |:---|:---:|:----|
-|**Homeomiric**| No| .|
-|**Cumulative**| No| .|
-|**Telic**| No | .|
-|**Instantaneous**| No | .|
+|**Homeomiric**| ?!| It depends on the response, some may be homeomeric, others maybe not! At the same time, since we consider a process (e.g. moving a hand) is a response, then also (by consideration) every part of this process is also a response.|
+|**Cumulative**| Yes| Two behavioural processes (e.g., speaking loudly) together are a behavior.|
+|**Telic**| Yes | It has a natural ending (when a change is made).|
+|**Instantaneous**| ?! | No peak moment, at which we can say the x is done and before that the x process was not done.|
 
 .
 
-### Process:
-> The. [Read more..](http://amigo.geneontology.org/amigo/term/GO:0008152)
+###       Acquisition of nutrients from other organism during symbiotic interaction:
+> The production of structures and/or molecules in an organism that are required for the acquisition and/or utilization of nutrients obtained from a second organism, where the two organisms are in a symbiotic interaction. [Read more..](http://amigo.geneontology.org/amigo/term/GO:0008152)
 
 ||||
 |:---|:---:|:----|
-|**Homeomiric**| No| .|
-|**Cumulative**| No| .|
-|**Telic**| No | .|
-|**Instantaneous**| No | .|
+|**Homeomiric**| No| Some parts of an acquisition of nutrients process (e.g. production of structure) is not itself a acquisition of nutrients process.|
+|**Cumulative**| Yes| Two processes of acquisition of nutrients can be called a (i.e., one) acquisition of nutrients process.|
+|**Telic**| Yes | It has a natural ending (when it gets nutrients from the other organisms) but it homeomeric.|
+|**Instantaneous**| No | No peak moment, at which we can say the x is done and before that the x process was not done.|
 
 .
 
-### Process:
-> The. [Read more..](http://amigo.geneontology.org/amigo/term/GO:0008152)
+###       Feeding on or from other organism:
+> The process of consuming the whole or part of another organism for the purposes of nutrition. [Read more..](http://amigo.geneontology.org/amigo/term/GO:0008152)
 
 ||||
 |:---|:---:|:----|
-|**Homeomiric**| No| .|
-|**Cumulative**| No| .|
-|**Telic**| No | .|
-|**Instantaneous**| No | .|
+|**Homeomiric**| Yes| every part of such a feeding process is a feeding process. Imagine an insect coming to your skin, her feeding from your blood starts when she starts sucking your blood and ends when she stope sucking.|
+|**Cumulative**| Yes| Two such feedings processes (e.g., an insect sucking blood from me) together are a feeding process.|
+|**Telic**| No | No natural ending, it can continue forever.|
+|**Instantaneous**| No | No peak moment, at which we can say the x is done and before that the x process was not done.|
 
 .
 
-### Process:
-> The. [Read more..](http://amigo.geneontology.org/amigo/term/GO:0008152)
+###       carbohydrate utilization:
+> A series of processes that forms an integrated mechanism by which a cell or an organism detects the depletion of primary carbohydrate sources,usually glucose, and then activates genes to scavenge the last traces of the primary carbohydrate source and to transport and metabolize alternate carbohydrate sources. The utilization process begins when the cell or organism detects carbohydrate levels, includes the activation of genes whose products detect, transport or metabolize carbohydrates, and ends when the carbohydrate is incorporated into the cell or organism metabolism. [Read more..](http://amigo.geneontology.org/amigo/term/GO:0008152)
 
 ||||
 |:---|:---:|:----|
-|**Homeomiric**| No| .|
-|**Cumulative**| No| .|
-|**Telic**| No | .|
-|**Instantaneous**| No | .|
+|**Homeomiric**| No| Some parts of such a utilization process (e.g. detection of levels) is not itself a utilization process.|
+|**Cumulative**| Yes| Two utilization processes can be combined together can still called one utilization.|
+|**Telic**| Yes | It has a natural ending (when a ends x is incorporated into the cell or organism metabolism.|
+|**Instantaneous**| No | No peak moment, at which we can say the x is done and before that the x process was not done.|
 
 .
 
-### Process:
-> The. [Read more..](http://amigo.geneontology.org/amigo/term/GO:0008152)
+###       Carbon Utilization:
+> A series of processes that forms an integrated mechanism by which a cell or an organism detects the depletion of primary carbon sources and then activates genes to scavenge the last traces of the primary carbon source and to transport and metabolize alternative carbon sources such as carbon dioxide or carbonic acid. The utilization process begins when the cell or organism detects carbon levels, includes the activation of genes whose products detect, transport or metabolize carbon-containing substances, and ends when carbon is incorporated into the cell or organism metabolism. [Read more..](http://amigo.geneontology.org/amigo/term/GO:0008152)
 
 ||||
 |:---|:---:|:----|
-|**Homeomiric**| No| .|
-|**Cumulative**| No| .|
-|**Telic**| No | .|
-|**Instantaneous**| No | .|
+|**Homeomiric**| No| Some parts of such a utilization process (e.g. detection of levels) is not itself a utilization process.|
+|**Cumulative**| Yes| Two utilization processes can be combined together can still called one utilization.|
+|**Telic**| Yes | It has a natural ending (when a ends x is incorporated into the cell or organism metabolism.|
+|**Instantaneous**| No | No peak moment, at which we can say the x is done and before that the x process was not done.|
 
 .
 
-### Process:
-> The. [Read more..](http://amigo.geneontology.org/amigo/term/GO:0008152)
+###       Nitrogen Utilization:
+> A series of processes that forms an integrated mechanism by which a cell or an organism detects the depletion of primary nitrogen source, usually ammonia, and then activates genes to scavenge the last traces of the primary nitrogen source and to transport and metabolize alternative nitrogen sources. The utilization process begins when the cell or organism detects nitrogen levels, includes the activation of genes whose products detect, transport or metabolize nitrogen-containing substances, and ends when nitrogen is incorporated into the cell or organism's metabolism. [Read more..](http://amigo.geneontology.org/amigo/term/GO:0008152)
 
 ||||
 |:---|:---:|:----|
-|**Homeomiric**| No| .|
-|**Cumulative**| No| .|
-|**Telic**| No | .|
-|**Instantaneous**| No | .|
+|**Homeomiric**| No| Some parts of such a utilization process (e.g. detection of levels) is not itself a utilization process.|
+|**Cumulative**| Yes| Two utilization processes can be combined together can still called one utilization.|
+|**Telic**| Yes | It has a natural ending (when a ends x is incorporated into the cell or organism's metabolism.|
+|**Instantaneous**| No | No peak moment, at which we can say the x is done and before that the x process was not done.|
 
 .
 
-### Process:
-> The. [Read more..](http://amigo.geneontology.org/amigo/term/GO:0008152)
+###       Phosphorus Utilization:
+> A series of processes that forms an integrated mechanism by which a cell or an organism detects the depletion of primary phosphorus source and then activates genes to scavenge the last traces of the primary phosphorus source and to transport and metabolize alternative phosphorus sources. The utilization process begins when the cell or organism detects phosphorus levels, includes the phosphorus-containing substances, and ends when phosphorus is incorporated into the cell or organism's metabolism. [Read more..](http://amigo.geneontology.org/amigo/term/GO:0008152)
 
 ||||
 |:---|:---:|:----|
-|**Homeomiric**| No| .|
-|**Cumulative**| No| .|
-|**Telic**| No | .|
-|**Instantaneous**| No | .|
+|**Homeomiric**| No| Some parts of such a utilization process (e.g. detection of levels) is not itself a utilization process.|
+|**Cumulative**| Yes| Two utilization processes can be combined together can still called one utilization.|
+|**Telic**| Yes | It has a natural ending (when a ends x is incorporated into the cell or organism's metabolism.|
+|**Instantaneous**| No | No peak moment, at which we can say the x is done and before that the x process was not done.|
 
 .
 
-### Process:
-> The. [Read more..](http://amigo.geneontology.org/amigo/term/GO:0008152)
-
-||||
-|:---|:---:|:----|
-|**Homeomiric**| No| .|
-|**Cumulative**| No| .|
-|**Telic**| No | .|
-|**Instantaneous**| No | .|
-
-.
-
-### Process:
-> The. [Read more..](http://amigo.geneontology.org/amigo/term/GO:0008152)
-
-||||
-|:---|:---:|:----|
-|**Homeomiric**| No| .|
-|**Cumulative**| No| .|
-|**Telic**| No | .|
-|**Instantaneous**| No | .|
-
-.
-
-### Process:
-> The. [Read more..](http://amigo.geneontology.org/amigo/term/GO:0008152)
-
-||||
-|:---|:---:|:----|
-|**Homeomiric**| No| .|
-|**Cumulative**| No| .|
-|**Telic**| No | .|
-|**Instantaneous**| No | .|
-
-.
-
-### Process:
-> The. [Read more..](http://amigo.geneontology.org/amigo/term/GO:0008152)
-
-||||
-|:---|:---:|:----|
-|**Homeomiric**| No| .|
-|**Cumulative**| No| .|
-|**Telic**| No | .|
-|**Instantaneous**| No | .|
-
-.
-
-### Process:
-> The. [Read more..](http://amigo.geneontology.org/amigo/term/GO:0008152)
-
-||||
-|:---|:---:|:----|
-|**Homeomiric**| No| .|
-|**Cumulative**| No| .|
-|**Telic**| No | .|
-|**Instantaneous**| No | .|
-
-.
-
-### Process:
-> The. [Read more..](http://amigo.geneontology.org/amigo/term/GO:0008152)
-
-||||
-|:---|:---:|:----|
-|**Homeomiric**| No| .|
-|**Cumulative**| No| .|
-|**Telic**| No | .|
-|**Instantaneous**| No | .|
-
-.
-
-### Process:
-> The. [Read more..](http://amigo.geneontology.org/amigo/term/GO:0008152)
-
-||||
-|:---|:---:|:----|
-|**Homeomiric**| No| .|
-|**Cumulative**| No| .|
-|**Telic**| No | .|
-|**Instantaneous**| No | .|
-
-.
-
-### Process:
-> The. [Read more..](http://amigo.geneontology.org/amigo/term/GO:0008152)
-
-||||
-|:---|:---:|:----|
-|**Homeomiric**| No| .|
-|**Cumulative**| No| .|
-|**Telic**| No | .|
-|**Instantaneous**| No | .|
-
-.
-
-### Process:
-> The. [Read more..](http://amigo.geneontology.org/amigo/term/GO:0008152)
-
-||||
-|:---|:---:|:----|
-|**Homeomiric**| No| .|
-|**Cumulative**| No| .|
-|**Telic**| No | .|
-|**Instantaneous**| No | .|
-
-.
-
-### Process:
-> The. [Read more..](http://amigo.geneontology.org/amigo/term/GO:0008152)
-
-||||
-|:---|:---:|:----|
-|**Homeomiric**| No| .|
-|**Cumulative**| No| .|
-|**Telic**| No | .|
-|**Instantaneous**| No | .|
-
-.
-
-### Process:
-> The. [Read more..](http://amigo.geneontology.org/amigo/term/GO:0008152)
-
-||||
-|:---|:---:|:----|
-|**Homeomiric**| No| .|
-|**Cumulative**| No| .|
-|**Telic**| No | .|
-|**Instantaneous**| No | .|
-
-.
-
-### Process:
-> The. [Read more..](http://amigo.geneontology.org/amigo/term/GO:0008152)
-
-||||
-|:---|:---:|:----|
-|**Homeomiric**| No| .|
-|**Cumulative**| No| .|
-|**Telic**| No | .|
-|**Instantaneous**| No | .|
-
-
-.
-
-### Process:
-> The. [Read more..](http://amigo.geneontology.org/amigo/term/GO:0008152)
-
-||||
-|:---|:---:|:----|
-|**Homeomiric**| No| .|
-|**Cumulative**| No| .|
-|**Telic**| No | .|
-|**Instantaneous**| No | .|
-
-.
-
-### Process:
-> The. [Read more..](http://amigo.geneontology.org/amigo/term/GO:0008152)
-
-||||
-|:---|:---:|:----|
-|**Homeomiric**| No| .|
-|**Cumulative**| No| .|
-|**Telic**| No | .|
-|**Instantaneous**| No | .|
-
-.
-
-### Process:
-> The. [Read more..](http://amigo.geneontology.org/amigo/term/GO:0008152)
-
-||||
-|:---|:---:|:----|
-|**Homeomiric**| No| .|
-|**Cumulative**| No| .|
-|**Telic**| No | .|
-|**Instantaneous**| No | .|
-
-.
-
-### Process:
-> The. [Read more..](http://amigo.geneontology.org/amigo/term/GO:0008152)
-
-||||
-|:---|:---:|:----|
-|**Homeomiric**| No| .|
-|**Cumulative**| No| .|
-|**Telic**| No | .|
-|**Instantaneous**| No | .|
 
 .
 
