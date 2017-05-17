@@ -27,8 +27,8 @@ Link: [ http://goo.gl/WuoX04]( http://goo.gl/WuoX04)
 
 .
 
-### Process:
-> The. [Read more..](http://amigo.geneontology.org/amigo/term/GO:0008152)
+###    Developmental Process:
+> A biological process whose specific outcome is the progression of an integrated living unit: an anatomical structure (which may be a subcellular structure, cell, tissue, or organ), or organism over time from an initial condition to a later condition. [Read more..](http://amigo.geneontology.org/amigo/term/GO:0008152)
 
 ||||
 |:---|:---:|:----|
@@ -44,46 +44,46 @@ Link: [ http://goo.gl/WuoX04]( http://goo.gl/WuoX04)
 
 ||||
 |:---|:---:|:----|
-|**Homeomiric**| No| .|
-|**Cumulative**| No| .|
-|**Telic**| No | .|
-|**Instantaneous**| No | .|
+|**Homeomiric**| Yes| every temporal part of a developmental process is a developmental process also.|
+|**Cumulative**| Yes| two processes of development together is a developmental process.|
+|**Telic**| No | No, because it does not have a natural ending.|
+|**Instantaneous**| No | No peak moment, at which we can say the developement is done and before that the developement process was not done.|
 
 .
 
-### Process:
-> The. [Read more..](http://amigo.geneontology.org/amigo/term/GO:0008152)
+###    Reproduction:
+> The production of new individuals that contain some portion of genetic material inherited from one or more parent organisms. [Read more..](http://amigo.geneontology.org/amigo/term/GO:0008152)
 
 ||||
 |:---|:---:|:----|
-|**Homeomiric**| No| .|
-|**Cumulative**| No| .|
-|**Telic**| No | .|
-|**Instantaneous**| No | .|
+|**Homeomiric**| No| The division of cells, itself is not a reproduction.|
+|**Cumulative**| No| two reproductions together are no a reproduction .|
+|**Telic**| No | two reproductions together are not a reproduction .|
+|**Instantaneous**| Yes | It has a peak moment (when the new individual is produced) at which the process is considered done, and all temporal parts before this peak were not themselves reproduction|
 
 .
 
-### Process:
-> The. [Read more..](http://amigo.geneontology.org/amigo/term/GO:0008152)
+###    Biological Adhesion:
+> The attachment of a cell or organism to a substrate, another cell, or other organism. Biological adhesion includes intracellular attachment between membrane regions. [Read more..](http://amigo.geneontology.org/amigo/term/GO:0008152)
 
 ||||
 |:---|:---:|:----|
-|**Homeomiric**| No| .|
-|**Cumulative**| No| .|
-|**Telic**| No | .|
-|**Instantaneous**| No | .|
+|**Homeomiric**| No| a cell moving towards another cell, which is a temporal part, is not adhesion.|
+|**Cumulative**| No| Two process of adhesions cannot be summed up to become one adhesion.|
+|**Telic**| No | Although adhesion seem to have a natural ending (when the adhesions is done) but not every part of the process is adhesion such the first temporal part (when cells move towards each other) this move is not, itself, an adhesion process..|
+|**Instantaneous**| Yes | There is a peak (the strong sticking) at which the process is considered done, and all temporal parts before the peak are not themselves adhesion.|
 
 .
 
-### Process:
-> The. [Read more..](http://amigo.geneontology.org/amigo/term/GO:0008152)
+###    Cell Aggregation:
+> The clustering together and adhesion of initially separate cells to form an aggregate. Examples include the clustering of unicellular organisms or blood cells in suspension and the condensation of mesenchymal cells during cartilage formation. [Read more..](http://amigo.geneontology.org/amigo/term/GO:0008152)
 
 ||||
 |:---|:---:|:----|
-|**Homeomiric**| No| .|
-|**Cumulative**| No| .|
-|**Telic**| No | .|
-|**Instantaneous**| No | .|
+|**Homeomiric**| No| Cells movement, which is a temporal part, is not aggregation.|
+|**Cumulative**| Yes| Two aggregations together are aggregation.|
+|**Telic**| No | Cells can continue aggregating and no point at which the aggregation will naturally stop .|
+|**Instantaneous**| No | No peak moment, at which we can say the aggregation is done and before that it was not done..|
 
 .
 
