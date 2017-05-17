@@ -15,15 +15,15 @@ Link: [ http://goo.gl/WuoX04]( http://goo.gl/WuoX04)
 
 .
 
-### Process:
-> The. [Read more..](http://amigo.geneontology.org/amigo/term/GO:0008152)
+###    Growth:
+> The increase in size or mass of an entire organism, a part of an organism or a cell. [Read more..](http://amigo.geneontology.org/amigo/term/GO:0008152)
 
 ||||
 |:---|:---:|:----|
-|**Homeomiric**| No| .|
-|**Cumulative**| No| .|
-|**Telic**| No | .|
-|**Instantaneous**| No | .|
+|**Homeomiric**| Yes| every temporal part of growth is a growth process also.|
+|**Cumulative**| Yes| two processes of growth together is a growth process.|
+|**Telic**| No | No, because it does not have a natural ending.|
+|**Instantaneous**| No | No peak moment, at which we can say the growth is done and before that the growth process was not done..|
 
 .
 
