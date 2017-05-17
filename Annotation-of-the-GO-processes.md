@@ -1,5 +1,5 @@
-The full annotation of the Top Levels Processes in the Gene Ontology:
-Link: [ http://goo.gl/WuoX04]( http://goo.gl/WuoX04)
+The full annotation of the Top Levels Processes in the Gene Ontology
+
 
 .
 
@@ -8,115 +8,115 @@ Link: [ http://goo.gl/WuoX04]( http://goo.gl/WuoX04)
 
 ||||
 |:---|:---:|:----|
-|**Homeomiric**| No| as not every part of it is metabolic.
+|**Homeomiric**| No| Not every temporal part of it (e.g., catabolism) alone is a metabolic process|
 |**Cumulative**| Yes| as two metabolic processes together are called a metabolic process.|
-|**Telic**| No | It may have a natural ending (e.g., when a protein catabolic ends), but it is not homeomeric, so it is not a telic.|
+|**Telic**| No | It may have a natural ending (e.g., when a protein catabolic ends), but it is not homeomiric, so it is not a telic.|
 |**Instantaneous**| No | No peak moment, at which we can say the Metabolic process is done and before that the Metabolic process was not done.|
 
 .
 
-###    Growth:
+### Growth:
 > The increase in size or mass of an entire organism, a part of an organism or a cell. [Read more..](http://amigo.geneontology.org/amigo/term/GO:0008152)
 
 ||||
 |:---|:---:|:----|
-|**Homeomiric**| Yes| every temporal part of growth is a growth process also.|
+|**Homeomiric**| Yes| Every temporal part of a growth is a growth process.|
 |**Cumulative**| Yes| two processes of growth together is a growth process.|
 |**Telic**| No | No, because it does not have a natural ending.|
 |**Instantaneous**| No | No peak moment, at which we can say the growth is done and before that the growth process was not done..|
 
 .
 
-###    Developmental Process:
+### Developmental Process:
 > A biological process whose specific outcome is the progression of an integrated living unit: an anatomical structure (which may be a subcellular structure, cell, tissue, or organ), or organism over time from an initial condition to a later condition. [Read more..](http://amigo.geneontology.org/amigo/term/GO:0008152)
 
 ||||
 |:---|:---:|:----|
-|**Homeomiric**| Yes| every temporal part of a developmental process is a developmental process also.|
+|**Homeomiric**| Yes| Every temporal part of a developmental process is a developmental process.|
 |**Cumulative**| Yes| two processes of development together is a developmental process.|
 |**Telic**| No |  because it does not have a natural ending.|
-|**Instantaneous**| No | as no peak moment, at which we can say the developement is done and before that the development process was not done.|
+|**Instantaneous**| No | as no peak moment, at which we can say the development is done and before that the development process was not done.|
 
 .
 
-###    Reproduction:
+### Reproduction:
 > The production of new individuals that contain some portion of genetic material inherited from one or more parent organisms. [Read more..](http://amigo.geneontology.org/amigo/term/GO:0008152)
 
 ||||
 |:---|:---:|:----|
-|**Homeomiric**| No| The division of cells, itself is not a reproduction.|
+|**Homeomiric**| No| Not every temporal part of a reproduction (e.g., cell division) alone is a reproduction.|
 |**Cumulative**| No| two reproductions together are no a reproduction .|
 |**Telic**| No | two reproductions together are not a reproduction .|
 |**Instantaneous**| Yes | It has a peak moment (when the new individual is produced) at which the process is considered done, and all temporal parts before this peak were not themselves reproduction|
 
 .
 
-###    Biological Adhesion:
+### Biological Adhesion:
 > The attachment of a cell or organism to a substrate, another cell, or other organism. Biological adhesion includes intracellular attachment between membrane regions. [Read more..](http://amigo.geneontology.org/amigo/term/GO:0008152)
 
 ||||
 |:---|:---:|:----|
-|**Homeomiric**| No| a cell moving towards another cell, which is a temporal part, is not adhesion.|
-|**Cumulative**| No| Two process of adhesions cannot be summed up to become one adhesion.|
+|**Homeomiric**| No| A cell moving towards another cell, which is a temporal part of adhesion, is not itself an adhesion.|
+|**Cumulative**| No| Two processes of adhesions cannot be summed up to become one adhesion.|
 |**Telic**| No | Although adhesion seem to have a natural ending (when the adhesions is done) but not every part of the process is adhesion such the first temporal part (when cells move towards each other) this move is not, itself, an adhesion process..|
 |**Instantaneous**| Yes | There is a peak (the strong sticking) at which the process is considered done, and all temporal parts before the peak are not themselves adhesion.|
 
 .
 
-###    Cell Aggregation:
+### Cell Aggregation:
 > The clustering together and adhesion of initially separate cells to form an aggregate. Examples include the clustering of unicellular organisms or blood cells in suspension and the condensation of mesenchymal cells during cartilage formation. [Read more..](http://amigo.geneontology.org/amigo/term/GO:0008152)
 
 ||||
 |:---|:---:|:----|
-|**Homeomiric**| No| Cells movement, which is a temporal part, is not aggregation.|
+|**Homeomiric**| No| Cells movement towards each other, which is a temporal part an aggregation, is not itself an aggregation.|
 |**Cumulative**| Yes| Two aggregations together are aggregation.|
 |**Telic**| No | Cells can continue aggregating and no point at which the aggregation will naturally stop .|
 |**Instantaneous**| No | No peak moment, at which we can say the aggregation is done and before that it was not done..|
 
 .
 
-###    Pigmentation:
+### Pigmentation:
 > The accumulation of pigment in an organism, tissue or cell, either by increased deposition or by increased number of cells. [Read more..](http://amigo.geneontology.org/amigo/term/GO:0008152)
 
 ||||
 |:---|:---:|:----|
-|**Homeomiric**| No| Cells movement, which is a temporal part, is not a pigmentation.|
+|**Homeomiric**| No| The process of pigment or cells moving towards each other, which is a temporal part of pigmentation, is not itself a pigmentation process.|
 |**Cumulative**| Yes| Two pigmentations together are pigmentation.|
 |**Telic**| No | Pigment can continue accumulation and no point at which the accumulation will naturally stop .|
 |**Instantaneous**| No | No peak moment at which is we considered the accumulation/Pigmentation is done, and before that it is not done.|
 
 .
 
-###    Cellular component organization or biogenesis:
+### Cellular component organization or biogenesis:
 > A process that results in the biosynthesis of constituent macromolecules, assembly, arrangement of constituent parts, or disassembly of a cellular component. [Read more..](http://amigo.geneontology.org/amigo/term/GO:0008152)
 
 ||||
 |:---|:---:|:----|
-|**Homeomiric**| No| some parts of a cellular component organization process (e.g. movement of cellular component) is not itself a cellular component organization process .|
+|**Homeomiric**| No| Some temporal parts of a cellular component organization process (e.g. cellular components coming close to each other) is not itself a cellular component organization process.|
 |**Cumulative**| Yes| Two Cellular component organization processes can be combined together and still be called a (i.e., one) cellular component organization.|
 |**Telic**| Yes | it ends naturally when the organization is done.|
 |**Instantaneous**| No | No peak moment, at which we can say the x is done and before that the x process was not done.|
 
 .
 
-###    Localization:
+### Localization:
 > Any process in which a cell, a substance, or a cellular entity, such as a protein complex or organelle, is transported, tethered to or otherwise maintained in a specific location. In the case of substances, localization may also be achieved via selective degradation. [Read more..](http://amigo.geneontology.org/amigo/term/GO:0008152)
 
 ||||
 |:---|:---:|:----|
-|**Homeomiric**| Yes| every part of the transportation of a cell into the same/another specific location is localization.|
+|**Homeomiric**| Yes| Every temporal part of the transportation of a cell into the same/another specific location is a localization!|
 |**Cumulative**| ?! | Two processes of localization/transportation (into a specific location) cannot be summed up.|
 |**Telic**| Yes | it ends naturally when something localized is in a specific place + the first parts of the processes are also localization (homeomeric).|
 |**Instantaneous**| No | No peak moment, at which we can say the localization is done and before that the localization process was not done.|
 
 .
 
-###    Single-organism Transport:
+### Single-organism Transport:
 > The directed movement of substances (such as macromolecules, small molecules, ions) into, out of or within a cell, or between cells, or within a multicellular organism by means of some agent such as a transporter or pore, involving a single organism. [Read more..](http://amigo.geneontology.org/amigo/term/GO:0008152)
 
 ||||
 |:---|:---:|:----|
-|**Homeomiric**| Yes| every part of the transportation process of something into another location is transportation.|
+|**Homeomiric**| Yes| Every temporal part of the transportation process of an organism into another location is itself a transportation process.|
 |**Cumulative**| ?!| Two transportations of something cannot be summed up or  combined together to become one transportation.|
 |**Telic**| Yes | It has a natural ending (when something is transported at a location) + it's homeomeric.|
 |**Instantaneous**| No | No peak moment, at which we can say the x is done and before that the x process was not done.|
@@ -128,50 +128,50 @@ Link: [ http://goo.gl/WuoX04]( http://goo.gl/WuoX04)
 
 ||||
 |:---|:---:|:----|
-|**Homeomiric**| Yes| every part of this movement process is also a self-propelled movement.|
+|**Homeomiric**| Yes| Every temporal part of self-propelled movement process is itself a self-propelled movement.|
 |**Cumulative**| Yes| The sum of two self-propelled movements is a self-propelled movement.|
 |**Telic**| No | No natural ending, it can continue forever.|
 |**Instantaneous**| No | No peak moment, at which we can say the x is done and before that the x process was not done.|
 
 .
 
-###    Immune system process:
+### Immune system process:
 > Any process involved in the development or functioning of the immune system, an organismal system for calibrated responses to potential internal or invasive threats. [Read more..](http://amigo.geneontology.org/amigo/term/GO:0008152)
 
 ||||
 |:---|:---:|:----|
-|**Homeomiric**| No| some parts of an immune system process (e.g. detection of a threat) is not itself an immune system process.|
+|**Homeomiric**| No| There are some temporal parts of an immune system process (e.g. the first half of the detection of a threat) is not itself an immune system process.|
 |**Cumulative**| Yes| Two immune system processes can be combined together and can still be called a (i.e., one) immune system process.|
 |**Telic**| Yes | It has a natural ending (when the threat ends) .|
 |**Instantaneous**| No | No peak moment, at which we can say the x is done and before that the x process was not done.|
 
 .
 
-###    Biological Regulation:
+### Biological Regulation:
 > Any process that modulates a measurable attribute of any biological process, quality or function. [Read more..](http://amigo.geneontology.org/amigo/term/GO:0008152)
 
 ||||
 |:---|:---:|:----|
-|**Homeomiric**| No| some parts of the regulation process(e.g. increasing a rate) is not itself a regulation process.|
+|**Homeomiric**| No| The are some temporal parts of a regulation process (e.g. when starting to increase a rate) is not alone a regulation process.|
 |**Cumulative**| ?!| Two regulations process can be combined together can still called one regulation.|
 |**Telic**| ?! | Although it naturally ends when a rate/frequency is reached, but it is not a homeomeric process.|
 |**Instantaneous**| ?! | It has a peak moment (when the targeted frequency rate is reached) + it is not a homomeric process.|
 
 .
 
-###    Cell Killing:
+### Cell Killing:
 > Any process in an organism that results in the killing of its own cells or those of another organism, including in some cases the death of the other organism. [Read more..](http://amigo.geneontology.org/amigo/term/GO:0008152)
 
 ||||
 |:---|:---:|:----|
-|**Homeomiric**| No| some parts of the cell killing (e.g. producing some cytotoxic material) is not itself a cell killing process.|
+|**Homeomiric**| No| Not every temporal part of a cell killing process (e.g. when starting to produce a cytotoxic material) is not alone a cell killing process.|
 |**Cumulative**| No| Two cell killings are two killings, they cannot be summed up to a killing.|
-|**Telic**| No | although it ends when cell die, but it is not a homeomeric process.|
-|**Instantaneous**| Yes |  it has a peak moment (the death process) + it is not homeomeric and.|
+|**Telic**| No | although it ends when cell die, but it is not a homeomiric process.|
+|**Instantaneous**| Yes |  it has a peak moment (the death process) + it is not homeomiric and.|
 
 .
 
-###    Signaling:
+### Signaling:
 > The entirety of a process in which information is transmitted within a biological system. This process begins with an active signal and ends when a cellular response has been triggered. [Read more..](http://amigo.geneontology.org/amigo/term/GO:0008152)
 
 ||||
