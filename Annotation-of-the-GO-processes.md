@@ -183,12 +183,12 @@ The full annotation of the Top Levels Processes in the Gene Ontology
 
 .
 
-###    Response to Stimulus:
+### Response to Stimulus:
 > Any process that results in a change in state or activity of a cell or an organism (in terms of movement, secretion, enzyme production, gene expression, etc.) as a result of a stimulus. The process begins with detection of the stimulus and ends with a change in state or activity or the cell or organism. [Read more..](http://amigo.geneontology.org/amigo/term/GO:0008152)
 
 ||||
 |:---|:---:|:----|
-|**Homeomiric**| ?!| It depends on the response, some may be homeomeric, others maybe not! At the same time, since we consider a process (e.g. moving a hand) is a response, then also (by consideration) every part of this process is also a response.|
+|**Homeomeric**| ?!| It depends on the response, some may be homeomeric, others maybe not! At the same time, since we consider a process (e.g. moving a hand) is a response, then also (by consideration) every part of this process is also a response.|
 |**Cumulative**| ?!| A response and another response are two responses, and they do not together make one (e.g., longer) response.|
 |**Telic**| Yes | It has a natural ending (when a change is made).|
 |**Instantaneous**| ?! | No peak moment, at which we can say the x is done and before that the x process was not done.|
@@ -200,8 +200,8 @@ The full annotation of the Top Levels Processes in the Gene Ontology
 
 ||||
 |:---|:---:|:----|
-|**Homeomiric**| ?!| It depends on the response, some may be homeomeric, others maybe not! At the same time, since we consider a process (e.g. moving a hand) is a response, then also (by consideration) every part of this process is also a response.|
-|**Cumulative**| Yes| Two behavioural processes (e.g., speaking loudly) together are a behavior.|
+|**Homeomeric**| ?!| It depends on the response, some may be homeomeric, others maybe not! At the same time, since we consider a process (e.g. moving a hand) is a response, then also (by consideration) every part of this process is also a response.|
+|**Cumulative**| Yes| Two behavioral processes (e.g., speaking loudly) together are a behavior.|
 |**Telic**| Yes | It has a natural ending (when a change is made).|
 |**Instantaneous**| ?! | No peak moment, at which we can say the x is done and before that the x process was not done.|
 
@@ -212,7 +212,7 @@ The full annotation of the Top Levels Processes in the Gene Ontology
 
 ||||
 |:---|:---:|:----|
-|**Homeomiric**| No| Some parts of an acquisition of nutrients process (e.g. production of structure) is not itself a acquisition of nutrients process.|
+|**Homeomeric**| No| Some parts of an acquisition of nutrients process (e.g. production of structure) is not itself a acquisition of nutrients process.|
 |**Cumulative**| Yes| Two processes of acquisition of nutrients can be called a (i.e., one) acquisition of nutrients process.|
 |**Telic**| Yes | It has a natural ending (when it gets nutrients from the other organisms) but it homeomeric.|
 |**Instantaneous**| No | No peak moment, at which we can say the x is done and before that the x process was not done.|
