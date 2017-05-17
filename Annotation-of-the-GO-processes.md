@@ -8,9 +8,9 @@ The full annotation of the Top Levels Processes in the Gene Ontology
 
 ||||
 |:---|:---:|:----|
-|**Homeomiric**| No| Not every temporal part of it (e.g., catabolism) alone is a metabolic process|
+|**Homeomeric**| No| Not every temporal part of it (e.g., catabolism) alone is a metabolic process|
 |**Cumulative**| Yes| as two metabolic processes together are called a metabolic process.|
-|**Telic**| No | It may have a natural ending (e.g., when a protein catabolic ends), but it is not homeomiric, so it is not a telic.|
+|**Telic**| No | It may have a natural ending (e.g., when a protein catabolic ends), but it is not homeomeric, so it is not a telic.|
 |**Instantaneous**| No | No peak moment, at which we can say the Metabolic process is done and before that the Metabolic process was not done.|
 
 .
@@ -20,7 +20,7 @@ The full annotation of the Top Levels Processes in the Gene Ontology
 
 ||||
 |:---|:---:|:----|
-|**Homeomiric**| Yes| Every temporal part of a growth is a growth process.|
+|**Homeomeric**| Yes| Every temporal part of a growth is a growth process.|
 |**Cumulative**| Yes| two processes of growth together is a growth process.|
 |**Telic**| No | No, because it does not have a natural ending.|
 |**Instantaneous**| No | No peak moment, at which we can say the growth is done and before that the growth process was not done..|
@@ -32,9 +32,9 @@ The full annotation of the Top Levels Processes in the Gene Ontology
 
 ||||
 |:---|:---:|:----|
-|**Homeomiric**| Yes| Every temporal part of a developmental process is a developmental process.|
+|**Homeomeric**| Yes| Every temporal part of a developmental process is a developmental process.|
 |**Cumulative**| Yes| two processes of development together is a developmental process.|
-|**Telic**| No |  because it does not have a natural ending.|
+|**Telic**| No | because it does not have a natural ending.|
 |**Instantaneous**| No | as no peak moment, at which we can say the development is done and before that the development process was not done.|
 
 .
@@ -44,7 +44,7 @@ The full annotation of the Top Levels Processes in the Gene Ontology
 
 ||||
 |:---|:---:|:----|
-|**Homeomiric**| No| Not every temporal part of a reproduction (e.g., cell division) alone is a reproduction.|
+|**Homeomeric**| No| Not every temporal part of a reproduction (e.g., cell division) alone is a reproduction.|
 |**Cumulative**| No| two reproductions together are no a reproduction .|
 |**Telic**| No | two reproductions together are not a reproduction .|
 |**Instantaneous**| Yes | It has a peak moment (when the new individual is produced) at which the process is considered done, and all temporal parts before this peak were not themselves reproduction|
@@ -56,7 +56,7 @@ The full annotation of the Top Levels Processes in the Gene Ontology
 
 ||||
 |:---|:---:|:----|
-|**Homeomiric**| No| A cell moving towards another cell, which is a temporal part of adhesion, is not itself an adhesion.|
+|**Homeomeric**| No| A cell moving towards another cell, which is a temporal part of adhesion, is not itself an adhesion.|
 |**Cumulative**| No| Two processes of adhesions cannot be summed up to become one adhesion.|
 |**Telic**| No | Although adhesion seem to have a natural ending (when the adhesions is done) but not every part of the process is adhesion such the first temporal part (when cells move towards each other) this move is not, itself, an adhesion process..|
 |**Instantaneous**| Yes | There is a peak (the strong sticking) at which the process is considered done, and all temporal parts before the peak are not themselves adhesion.|
@@ -68,7 +68,7 @@ The full annotation of the Top Levels Processes in the Gene Ontology
 
 ||||
 |:---|:---:|:----|
-|**Homeomiric**| No| Cells movement towards each other, which is a temporal part an aggregation, is not itself an aggregation.|
+|**Homeomeric**| No| Cells movement towards each other, which is a temporal part an aggregation, is not itself an aggregation.|
 |**Cumulative**| Yes| Two aggregations together are aggregation.|
 |**Telic**| No | Cells can continue aggregating and no point at which the aggregation will naturally stop .|
 |**Instantaneous**| No | No peak moment, at which we can say the aggregation is done and before that it was not done..|
@@ -80,7 +80,7 @@ The full annotation of the Top Levels Processes in the Gene Ontology
 
 ||||
 |:---|:---:|:----|
-|**Homeomiric**| No| The process of pigment or cells moving towards each other, which is a temporal part of pigmentation, is not itself a pigmentation process.|
+|**Homeomeric**| No| The process of pigment or cells moving towards each other, which is a temporal part of pigmentation, is not itself a pigmentation process.|
 |**Cumulative**| Yes| Two pigmentations together are pigmentation.|
 |**Telic**| No | Pigment can continue accumulation and no point at which the accumulation will naturally stop .|
 |**Instantaneous**| No | No peak moment at which is we considered the accumulation/Pigmentation is done, and before that it is not done.|
@@ -92,7 +92,7 @@ The full annotation of the Top Levels Processes in the Gene Ontology
 
 ||||
 |:---|:---:|:----|
-|**Homeomiric**| No| Some temporal parts of a cellular component organization process (e.g. cellular components coming close to each other) is not itself a cellular component organization process.|
+|**Homeomeric**| No| Some temporal parts of a cellular component organization process (e.g. cellular components coming close to each other) is not itself a cellular component organization process.|
 |**Cumulative**| Yes| Two Cellular component organization processes can be combined together and still be called a (i.e., one) cellular component organization.|
 |**Telic**| Yes | it ends naturally when the organization is done.|
 |**Instantaneous**| No | No peak moment, at which we can say the x is done and before that the x process was not done.|
@@ -104,7 +104,7 @@ The full annotation of the Top Levels Processes in the Gene Ontology
 
 ||||
 |:---|:---:|:----|
-|**Homeomiric**| Yes| Every temporal part of the transportation of a cell into the same/another specific location is a localization!|
+|**Homeomeric**| Yes| Every temporal part of the transportation of a cell into the same/another specific location is a localization!|
 |**Cumulative**| ?! | Two processes of localization/transportation (into a specific location) cannot be summed up.|
 |**Telic**| Yes | it ends naturally when something localized is in a specific place + the first parts of the processes are also localization (homeomeric).|
 |**Instantaneous**| No | No peak moment, at which we can say the localization is done and before that the localization process was not done.|
@@ -116,19 +116,19 @@ The full annotation of the Top Levels Processes in the Gene Ontology
 
 ||||
 |:---|:---:|:----|
-|**Homeomiric**| Yes| Every temporal part of the transportation process of an organism into another location is itself a transportation process.|
-|**Cumulative**| ?!| Two transportations of something cannot be summed up or  combined together to become one transportation.|
+|**Homeomeric**| Yes| Every temporal part of the transportation process of an organism into another location is itself a transportation process.|
+|**Cumulative**| ?!| Two transportations of something cannot be summed up or combined together to become one transportation.|
 |**Telic**| Yes | It has a natural ending (when something is transported at a location) + it's homeomeric.|
 |**Instantaneous**| No | No peak moment, at which we can say the x is done and before that the x process was not done.|
 
 .
 
-###    Locomotion:
+### Locomotion:
 > Self-propelled movement of a cell or organism from one location to another. [Read more..](http://amigo.geneontology.org/amigo/term/GO:0008152)
 
 ||||
 |:---|:---:|:----|
-|**Homeomiric**| Yes| Every temporal part of self-propelled movement process is itself a self-propelled movement.|
+|**Homeomeric**| Yes| Every temporal part of self-propelled movement process is itself a self-propelled movement.|
 |**Cumulative**| Yes| The sum of two self-propelled movements is a self-propelled movement.|
 |**Telic**| No | No natural ending, it can continue forever.|
 |**Instantaneous**| No | No peak moment, at which we can say the x is done and before that the x process was not done.|
@@ -140,7 +140,7 @@ The full annotation of the Top Levels Processes in the Gene Ontology
 
 ||||
 |:---|:---:|:----|
-|**Homeomiric**| No| There are some temporal parts of an immune system process (e.g. the first half of the detection of a threat) is not itself an immune system process.|
+|**Homeomeric**| No| There are some temporal parts of an immune system process (e.g. the first half of the detection of a threat) is not itself an immune system process.|
 |**Cumulative**| Yes| Two immune system processes can be combined together and can still be called a (i.e., one) immune system process.|
 |**Telic**| Yes | It has a natural ending (when the threat ends) .|
 |**Instantaneous**| No | No peak moment, at which we can say the x is done and before that the x process was not done.|
@@ -152,7 +152,7 @@ The full annotation of the Top Levels Processes in the Gene Ontology
 
 ||||
 |:---|:---:|:----|
-|**Homeomiric**| No| The are some temporal parts of a regulation process (e.g. when starting to increase a rate) is not alone a regulation process.|
+|**Homeomeric**| No| The are some temporal parts of a regulation process (e.g. when starting to increase a rate) is not alone a regulation process.|
 |**Cumulative**| ?!| Two regulations process can be combined together can still called one regulation.|
 |**Telic**| ?! | Although it naturally ends when a rate/frequency is reached, but it is not a homeomeric process.|
 |**Instantaneous**| ?! | It has a peak moment (when the targeted frequency rate is reached) + it is not a homomeric process.|
@@ -164,10 +164,10 @@ The full annotation of the Top Levels Processes in the Gene Ontology
 
 ||||
 |:---|:---:|:----|
-|**Homeomiric**| No| Not every temporal part of a cell killing process (e.g. when starting to produce a cytotoxic material) is not alone a cell killing process.|
+|**Homeomeric**| No| Not every temporal part of a cell killing process (e.g. when starting to produce a cytotoxic material) is not alone a cell killing process.|
 |**Cumulative**| No| Two cell killings are two killings, they cannot be summed up to a killing.|
-|**Telic**| No | although it ends when cell die, but it is not a homeomiric process.|
-|**Instantaneous**| Yes |  it has a peak moment (the death process) + it is not homeomiric and.|
+|**Telic**| No | although it ends when cell die, but it is not a homeomeric process.|
+|**Instantaneous**| Yes | it has a peak moment (the death process) + it is not homeomeric and.|
 
 .
 
@@ -176,7 +176,7 @@ The full annotation of the Top Levels Processes in the Gene Ontology
 
 ||||
 |:---|:---:|:----|
-|**Homeomiric**| Yes| Although some parts of a signaling process (e.g. changing the rate or frequency) does not seem to be itself a signaling process, however, since we consider (the entirety) to be a signaling process then we may also look at each part of it to be signaling. i.e., we (consider) it signaling because signaling itself is by consideration.|
+|**Homeomeric**| Yes!!| Although some parts of a signaling process (e.g. changing the rate or frequency) does not seem to be itself a signaling process, however, since we consider (the entirety) to be a signaling process then we may also look at each part of it to be signaling. i.e., we (consider) it signaling because signaling itself is by consideration.|
 |**Cumulative**| Yes| Two processes of signaling summed up together can be called a signaling process.|
 |**Telic**| Yes | It has a natural ending (when a response is triggered) + its homeomeric.|
 |**Instantaneous**| No | No peak moment, at which we can say the x is done and before that the x process was not done..|
@@ -188,91 +188,91 @@ The full annotation of the Top Levels Processes in the Gene Ontology
 
 ||||
 |:---|:---:|:----|
-|**Homeomeric**| ?!| It depends on the response, some may be homeomeric, others maybe not! At the same time, since we consider a process (e.g. moving a hand) is a response, then also (by consideration) every part of this process is also a response.|
+|**Homeomeric**| ?!| It depends on the response, some responses are be homeomeric (e.g. moving a hand), others are not (itch)! |
 |**Cumulative**| ?!| A response and another response are two responses, and they do not together make one (e.g., longer) response.|
 |**Telic**| Yes | It has a natural ending (when a change is made).|
 |**Instantaneous**| ?! | No peak moment, at which we can say the x is done and before that the x process was not done.|
 
 .
 
-###    Behavior:
+### Behavior:
 > The. [Read more..](http://amigo.geneontology.org/amigo/term/GO:0008152)
 
 ||||
 |:---|:---:|:----|
-|**Homeomeric**| ?!| It depends on the response, some may be homeomeric, others maybe not! At the same time, since we consider a process (e.g. moving a hand) is a response, then also (by consideration) every part of this process is also a response.|
+|**Homeomeric**| ?!| It depends on the response, some responses are be homeomeric (e.g. moving a hand), others are not (itch)!|
 |**Cumulative**| Yes| Two behavioral processes (e.g., speaking loudly) together are a behavior.|
 |**Telic**| Yes | It has a natural ending (when a change is made).|
 |**Instantaneous**| ?! | No peak moment, at which we can say the x is done and before that the x process was not done.|
 
 .
 
-###       Acquisition of nutrients from other organism during symbiotic interaction:
+### Acquisition of nutrients from other organism during symbiotic interaction:
 > The production of structures and/or molecules in an organism that are required for the acquisition and/or utilization of nutrients obtained from a second organism, where the two organisms are in a symbiotic interaction. [Read more..](http://amigo.geneontology.org/amigo/term/GO:0008152)
 
 ||||
 |:---|:---:|:----|
-|**Homeomeric**| No| Some parts of an acquisition of nutrients process (e.g. production of structure) is not itself a acquisition of nutrients process.|
+|**Homeomeric**| No| Some parts of an acquisition of nutrients process (e.g. production of structure) is not itself an acquisition of nutrients process.|
 |**Cumulative**| Yes| Two processes of acquisition of nutrients can be called a (i.e., one) acquisition of nutrients process.|
 |**Telic**| Yes | It has a natural ending (when it gets nutrients from the other organisms) but it homeomeric.|
 |**Instantaneous**| No | No peak moment, at which we can say the x is done and before that the x process was not done.|
 
 .
 
-###       Feeding on or from other organism:
+### Feeding on or from other organism:
 > The process of consuming the whole or part of another organism for the purposes of nutrition. [Read more..](http://amigo.geneontology.org/amigo/term/GO:0008152)
 
 ||||
 |:---|:---:|:----|
-|**Homeomiric**| Yes| every part of such a feeding process is a feeding process. Imagine an insect coming to your skin, her feeding from your blood starts when she starts sucking your blood and ends when she stope sucking.|
+|**Homeomeric**| Yes| Every part of such a feeding process is a feeding process. Imagine an insect coming to your skin, her feeding from your blood starts when she starts sucking your blood and ends when she stope sucking, and so every temporal part of sucking is sucking. |
 |**Cumulative**| Yes| Two such feedings processes (e.g., an insect sucking blood from me) together are a feeding process.|
 |**Telic**| No | No natural ending, it can continue forever.|
 |**Instantaneous**| No | No peak moment, at which we can say the x is done and before that the x process was not done.|
 
 .
 
-###       carbohydrate utilization:
+### Carbohydrate utilization:
 > A series of processes that forms an integrated mechanism by which a cell or an organism detects the depletion of primary carbohydrate sources,usually glucose, and then activates genes to scavenge the last traces of the primary carbohydrate source and to transport and metabolize alternate carbohydrate sources. The utilization process begins when the cell or organism detects carbohydrate levels, includes the activation of genes whose products detect, transport or metabolize carbohydrates, and ends when the carbohydrate is incorporated into the cell or organism metabolism. [Read more..](http://amigo.geneontology.org/amigo/term/GO:0008152)
 
 ||||
 |:---|:---:|:----|
-|**Homeomiric**| No| Some parts of such a utilization process (e.g. detection of levels) is not itself a utilization process.|
+|**Homeomeric**| No| There are some parts of a Carbohydrate utilization process (e.g. detection of carbohydrate levels) is not itself a Carbohydrate utilization process.|
 |**Cumulative**| Yes| Two utilization processes can be combined together can still called one utilization.|
 |**Telic**| Yes | It has a natural ending (when a ends x is incorporated into the cell or organism metabolism.|
 |**Instantaneous**| No | No peak moment, at which we can say the x is done and before that the x process was not done.|
 
 .
 
-###       Carbon Utilization:
+### Carbon Utilization:
 > A series of processes that forms an integrated mechanism by which a cell or an organism detects the depletion of primary carbon sources and then activates genes to scavenge the last traces of the primary carbon source and to transport and metabolize alternative carbon sources such as carbon dioxide or carbonic acid. The utilization process begins when the cell or organism detects carbon levels, includes the activation of genes whose products detect, transport or metabolize carbon-containing substances, and ends when carbon is incorporated into the cell or organism metabolism. [Read more..](http://amigo.geneontology.org/amigo/term/GO:0008152)
 
 ||||
 |:---|:---:|:----|
-|**Homeomiric**| No| Some parts of such a utilization process (e.g. detection of levels) is not itself a utilization process.|
+|**Homeomeric**| No| There are some parts of a Carbon utilization process (e.g. detection of carbohydrate levels) is not itself a Carbon utilization process.|
 |**Cumulative**| Yes| Two utilization processes can be combined together can still called one utilization.|
 |**Telic**| Yes | It has a natural ending (when a ends x is incorporated into the cell or organism metabolism.|
 |**Instantaneous**| No | No peak moment, at which we can say the x is done and before that the x process was not done.|
 
 .
 
-###       Nitrogen Utilization:
+### Nitrogen Utilization:
 > A series of processes that forms an integrated mechanism by which a cell or an organism detects the depletion of primary nitrogen source, usually ammonia, and then activates genes to scavenge the last traces of the primary nitrogen source and to transport and metabolize alternative nitrogen sources. The utilization process begins when the cell or organism detects nitrogen levels, includes the activation of genes whose products detect, transport or metabolize nitrogen-containing substances, and ends when nitrogen is incorporated into the cell or organism's metabolism. [Read more..](http://amigo.geneontology.org/amigo/term/GO:0008152)
 
 ||||
 |:---|:---:|:----|
-|**Homeomiric**| No| Some parts of such a utilization process (e.g. detection of levels) is not itself a utilization process.|
+|**Homeomeric**| No| There are some parts of a Nitrogen utilization process (e.g. detection of carbohydrate levels) is not itself a Nitrogen utilization process.|
 |**Cumulative**| Yes| Two utilization processes can be combined together can still called one utilization.|
 |**Telic**| Yes | It has a natural ending (when a ends x is incorporated into the cell or organism's metabolism.|
 |**Instantaneous**| No | No peak moment, at which we can say the x is done and before that the x process was not done.|
 
 .
 
-###       Phosphorus Utilization:
+### Phosphorus Utilization:
 > A series of processes that forms an integrated mechanism by which a cell or an organism detects the depletion of primary phosphorus source and then activates genes to scavenge the last traces of the primary phosphorus source and to transport and metabolize alternative phosphorus sources. The utilization process begins when the cell or organism detects phosphorus levels, includes the phosphorus-containing substances, and ends when phosphorus is incorporated into the cell or organism's metabolism. [Read more..](http://amigo.geneontology.org/amigo/term/GO:0008152)
 
 ||||
 |:---|:---:|:----|
-|**Homeomiric**| No| Some parts of such a utilization process (e.g. detection of levels) is not itself a utilization process.|
+|**Homeomeric**| No| There are some parts of a Phosphorus utilization process (e.g. detection of carbohydrate levels) is not itself a Phosphorus utilization process.|
 |**Cumulative**| Yes| Two utilization processes can be combined together can still called one utilization.|
 |**Telic**| Yes | It has a natural ending (when a ends x is incorporated into the cell or organism's metabolism.|
 |**Instantaneous**| No | No peak moment, at which we can say the x is done and before that the x process was not done.|
@@ -287,7 +287,7 @@ The full annotation of the Top Levels Processes in the Gene Ontology
 
 ||||
 |:---|:---:|:----|
-|**Homeomiric**| No| .|
+|**Homeomeric**| No| .|
 |**Cumulative**| No| .|
 |**Telic**| No | .|
 |**Instantaneous**| No | .|
