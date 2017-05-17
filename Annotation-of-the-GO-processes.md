@@ -1,11 +1,8 @@
 The full annotation of the Top Levels Processes in the Gene Ontology:
 Link: [ http://goo.gl/WuoX04]( http://goo.gl/WuoX04)
 
-### ** [ http://amigo.geneontology.org/amigo/term/GO:0008152]( Metabolic process):**
-> `The chemical reactions and pathways, including anabolism and catabolism, by which living organisms transform chemical substances. Metabolic processes typically transform small molecules, but also include macromolecular processes such as DNA repair and replication, and protein synthesis and degradation.
-[ http://amigo.geneontology.org/amigo/term/GO:0008152]( dd)
-
-`
+### [Metabolic Process](http://amigo.geneontology.org/amigo/term/GO:0008152):
+> `The chemical reactions and pathways, including anabolism and catabolism, by which living organisms transform chemical substances. Metabolic processes typically transform small molecules, but also include macromolecular processes such as DNA repair and replication, and protein synthesis and degradation.`
 
 **Homeomeric:** No, as not every part of it is metabolic
 
