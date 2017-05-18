@@ -18,7 +18,7 @@ Remark: The annotations presented in this document are **(Still a Work in Progre
 .
 
 ### Growth:
-> The increase in size or mass of an entire organism, a part of an organism or a cell. [Read more..](http://amigo.geneontology.org/amigo/term/GO:0008152)
+> The increase in size or mass of an entire organism, a part of an organism or a cell. [Read more..](http://amigo.geneontology.org/amigo/term/GO:0040007)
 
 ||||
 |:---|:---:|:----|
@@ -30,7 +30,7 @@ Remark: The annotations presented in this document are **(Still a Work in Progre
 .
 
 ### Developmental Process:
-> A biological process whose specific outcome is the progression of an integrated living unit: an anatomical structure (which may be a subcellular structure, cell, tissue, or organ), or organism over time from an initial condition to a later condition. [Read more..](http://amigo.geneontology.org/amigo/term/GO:0008152)
+> A biological process whose specific outcome is the progression of an integrated living unit: an anatomical structure (which may be a subcellular structure, cell, tissue, or organ), or organism over time from an initial condition to a later condition. [Read more..](http://amigo.geneontology.org/amigo/term/GO:0032502)
 
 ||||
 |:---|:---:|:----|
@@ -42,7 +42,7 @@ Remark: The annotations presented in this document are **(Still a Work in Progre
 .
 
 ### Reproduction:
-> The production of new individuals that contain some portion of genetic material inherited from one or more parent organisms. [Read more..](http://amigo.geneontology.org/amigo/term/GO:0008152)
+> The production of new individuals that contain some portion of genetic material inherited from one or more parent organisms. [Read more..](http://amigo.geneontology.org/amigo/term/GO:0000003)
 
 ||||
 |:---|:---:|:----|
@@ -54,7 +54,7 @@ Remark: The annotations presented in this document are **(Still a Work in Progre
 .
 
 ### Biological Adhesion:
-> The attachment of a cell or organism to a substrate, another cell, or other organism. Biological adhesion includes intracellular attachment between membrane regions. [Read more..](http://amigo.geneontology.org/amigo/term/GO:0008152)
+> The attachment of a cell or organism to a substrate, another cell, or other organism. Biological adhesion includes intracellular attachment between membrane regions. [Read more..](http://amigo.geneontology.org/amigo/term/GO:0022610)
 
 ||||
 |:---|:---:|:----|
@@ -66,7 +66,7 @@ Remark: The annotations presented in this document are **(Still a Work in Progre
 .
 
 ### Cell Aggregation:
-> The clustering together and adhesion of initially separate cells to form an aggregate. Examples include the clustering of unicellular organisms or blood cells in suspension and the condensation of mesenchymal cells during cartilage formation. [Read more..](http://amigo.geneontology.org/amigo/term/GO:0008152)
+> The clustering together and adhesion of initially separate cells to form an aggregate. Examples include the clustering of unicellular organisms or blood cells in suspension and the condensation of mesenchymal cells during cartilage formation. [Read more..](http://amigo.geneontology.org/amigo/term/GO:0098743)
 
 ||||
 |:---|:---:|:----|
@@ -77,7 +77,7 @@ Remark: The annotations presented in this document are **(Still a Work in Progre
 .
 
 ### Pigmentation:
-> The accumulation of pigment in an organism, tissue or cell, either by increased deposition or by increased number of cells. [Read more..](http://amigo.geneontology.org/amigo/term/GO:0008152)
+> The accumulation of pigment in an organism, tissue or cell, either by increased deposition or by increased number of cells. [Read more..](http://amigo.geneontology.org/amigo/term/GO:0043473)
 
 ||||
 |:---|:---:|:----|
@@ -88,7 +88,7 @@ Remark: The annotations presented in this document are **(Still a Work in Progre
 .
 
 ### Cellular component organization or biogenesis:
-> A process that results in the biosynthesis of constituent macromolecules, assembly, arrangement of constituent parts, or disassembly of a cellular component. [Read more..](http://amigo.geneontology.org/amigo/term/GO:0008152)
+> A process that results in the biosynthesis of constituent macromolecules, assembly, arrangement of constituent parts, or disassembly of a cellular component. [Read more..](http://amigo.geneontology.org/amigo/term/GO:0071840)
 
 ||||
 |:---|:---:|:----|
@@ -99,7 +99,7 @@ Remark: The annotations presented in this document are **(Still a Work in Progre
 .
 
 ### Localization:
-> Any process in which a cell, a substance, or a cellular entity, such as a protein complex or organelle, is transported, tethered to or otherwise maintained in a specific location. In the case of substances, localization may also be achieved via selective degradation. [Read more..](http://amigo.geneontology.org/amigo/term/GO:0008152)
+> Any process in which a cell, a substance, or a cellular entity, such as a protein complex or organelle, is transported, tethered to or otherwise maintained in a specific location. In the case of substances, localization may also be achieved via selective degradation. [Read more..](http://amigo.geneontology.org/amigo/term/GO:0051179)
 
 ||||
 |:---|:---:|:----|
@@ -110,7 +110,7 @@ Remark: The annotations presented in this document are **(Still a Work in Progre
 .
 
 ### Single-organism Transport:
-> The directed movement of substances (such as macromolecules, small molecules, ions) into, out of or within a cell, or between cells, or within a multicellular organism by means of some agent such as a transporter or pore,   a single organism. [Read more..](http://amigo.geneontology.org/amigo/term/GO:0008152)
+> The directed movement of substances (such as macromolecules, small molecules, ions) into, out of or within a cell, or between cells, or within a multicellular organism by means of some agent such as a transporter or pore,   a single organism. [Read more..](http://amigo.geneontology.org/amigo/term/GO:0044765)
 
 ||||
 |:---|:---:|:----|
@@ -124,7 +124,7 @@ Remark: The annotations presented in this document are **(Still a Work in Progre
 .
 
 ### Locomotion:
-> Self-propelled movement of a cell or organism from one location to another. [Read more..](http://amigo.geneontology.org/amigo/term/GO:0008152)
+> Self-propelled movement of a cell or organism from one location to another. [Read more..](http://amigo.geneontology.org/amigo/term/GO:0040011)
 
 ||||
 |:---|:---:|:----|
@@ -136,7 +136,7 @@ Remark: The annotations presented in this document are **(Still a Work in Progre
 .
 
 ### Immune system process:
-> Any process involved in the development or functioning of the immune system, an organismal system for calibrated responses to potential internal or invasive threats. [Read more..](http://amigo.geneontology.org/amigo/term/GO:0008152)
+> Any process involved in the development or functioning of the immune system, an organismal system for calibrated responses to potential internal or invasive threats. [Read more..](http://amigo.geneontology.org/amigo/term/GO:0002376)
 
 ||||
 |:---|:---:|:----|
@@ -148,7 +148,7 @@ Remark: The annotations presented in this document are **(Still a Work in Progre
 .
 
 ### Biological Regulation:
-> Any process that modulates a measurable attribute of any biological process, quality or function. [Read more..](http://amigo.geneontology.org/amigo/term/GO:0008152)
+> Any process that modulates a measurable attribute of any biological process, quality or function. [Read more..](http://amigo.geneontology.org/amigo/term/GO:0065007)
 
 ||||
 |:---|:---:|:----|
@@ -171,7 +171,7 @@ Remark: The annotations presented in this document are **(Still a Work in Progre
 .
 
 ### Signaling:
-> The entirety of a process in which information is transmitted within a biological system. This process begins with an active signal and ends when a cellular response has been triggered. [Read more..](http://amigo.geneontology.org/amigo/term/GO:0008152)
+> The entirety of a process in which information is transmitted within a biological system. This process begins with an active signal and ends when a cellular response has been triggered. [Read more..](http://amigo.geneontology.org/amigo/term/GO:0023052)
 
 ||||
 |:---|:---:|:----|
@@ -184,7 +184,7 @@ Remark: The annotations presented in this document are **(Still a Work in Progre
 .
 
 ### Response to Stimulus:
-> Any process that results in a change in state or activity of a cell or an organism (in terms of movement, secretion, enzyme production, gene expression, etc.) as a result of a stimulus. The process begins with detection of the stimulus and ends with a change in state or activity or the cell or organism. [Read more..](http://amigo.geneontology.org/amigo/term/GO:0008152)
+> Any process that results in a change in state or activity of a cell or an organism (in terms of movement, secretion, enzyme production, gene expression, etc.) as a result of a stimulus. The process begins with detection of the stimulus and ends with a change in state or activity or the cell or organism. [Read more..](http://amigo.geneontology.org/amigo/term/GO:0050896)
 
 ||||
 |:---|:---:|:----|
@@ -196,7 +196,7 @@ Remark: The annotations presented in this document are **(Still a Work in Progre
 .
 
 ### Behavior:
-> The internally coordinated responses (actions or inactions) of whole living organisms (individuals or groups) to internal or external stimuli. [Read more..](http://amigo.geneontology.org/amigo/term/GO:0008152)
+> The internally coordinated responses (actions or inactions) of whole living organisms (individuals or groups) to internal or external stimuli. [Read more..](http://amigo.geneontology.org/amigo/term/GO:0007610)
 
 ||||
 |:---|:---:|:----|
@@ -208,7 +208,7 @@ Remark: The annotations presented in this document are **(Still a Work in Progre
 .
 
 ### Acquisition of nutrients from other organism during symbiotic interaction:
-> The production of structures and/or molecules in an organism that are required for the acquisition and/or utilization of nutrients obtained from a second organism, where the two organisms are in a symbiotic interaction. [Read more..](http://amigo.geneontology.org/amigo/term/GO:0008152)
+> The production of structures and/or molecules in an organism that are required for the acquisition and/or utilization of nutrients obtained from a second organism, where the two organisms are in a symbiotic interaction. [Read more..](http://amigo.geneontology.org/amigo/term/GO:0051816)
 
 ||||
 |:---|:---:|:----|
@@ -220,7 +220,7 @@ Remark: The annotations presented in this document are **(Still a Work in Progre
 .
 
 ### Feeding on or from other organism:
-> The process of consuming the whole or part of another organism for the purposes of nutrition. [Read more..](http://amigo.geneontology.org/amigo/term/GO:0008152)
+> The process of consuming the whole or part of another organism for the purposes of nutrition. [Read more..](http://amigo.geneontology.org/amigo/term/GO:0044366)
 
 ||||
 |:---|:---:|:----|
@@ -232,7 +232,7 @@ Remark: The annotations presented in this document are **(Still a Work in Progre
 .
 
 ### Carbohydrate utilization:
-> A series of processes that forms an integrated mechanism by which a cell or an organism detects the depletion of primary carbohydrate sources,usually glucose, and then activates genes to scavenge the last traces of the primary carbohydrate source and to transport and metabolize alternate carbohydrate sources. The utilization process begins when the cell or organism detects carbohydrate levels, includes the activation of genes whose products detect, transport or metabolize carbohydrates, and ends when the carbohydrate is incorporated into the cell or organism metabolism. [Read more..](http://amigo.geneontology.org/amigo/term/GO:0008152)
+> A series of processes that forms an integrated mechanism by which a cell or an organism detects the depletion of primary carbohydrate sources,usually glucose, and then activates genes to scavenge the last traces of the primary carbohydrate source and to transport and metabolize alternate carbohydrate sources. The utilization process begins when the cell or organism detects carbohydrate levels, includes the activation of genes whose products detect, transport or metabolize carbohydrates, and ends when the carbohydrate is incorporated into the cell or organism metabolism. [Read more..](http://amigo.geneontology.org/amigo/term/GO:0009758)
 
 ||||
 |:---|:---:|:----|
@@ -244,7 +244,7 @@ Remark: The annotations presented in this document are **(Still a Work in Progre
 .
 
 ### Carbon Utilization:
-> A series of processes that forms an integrated mechanism by which a cell or an organism detects the depletion of primary carbon sources and then activates genes to scavenge the last traces of the primary carbon source and to transport and metabolize alternative carbon sources such as carbon dioxide or carbonic acid. The utilization process begins when the cell or organism detects carbon levels, includes the activation of genes whose products detect, transport or metabolize carbon-containing substances, and ends when carbon is incorporated into the cell or organism metabolism. [Read more..](http://amigo.geneontology.org/amigo/term/GO:0008152)
+> A series of processes that forms an integrated mechanism by which a cell or an organism detects the depletion of primary carbon sources and then activates genes to scavenge the last traces of the primary carbon source and to transport and metabolize alternative carbon sources such as carbon dioxide or carbonic acid. The utilization process begins when the cell or organism detects carbon levels, includes the activation of genes whose products detect, transport or metabolize carbon-containing substances, and ends when carbon is incorporated into the cell or organism metabolism. [Read more..](http://amigo.geneontology.org/amigo/term/GO:0015976)
 
 ||||
 |:---|:---:|:----|
@@ -256,7 +256,7 @@ Remark: The annotations presented in this document are **(Still a Work in Progre
 .
 
 ### Nitrogen Utilization:
-> A series of processes that forms an integrated mechanism by which a cell or an organism detects the depletion of primary nitrogen source, usually ammonia, and then activates genes to scavenge the last traces of the primary nitrogen source and to transport and metabolize alternative nitrogen sources. The utilization process begins when the cell or organism detects nitrogen levels, includes the activation of genes whose products detect, transport or metabolize nitrogen-containing substances, and ends when nitrogen is incorporated into the cell or organism's metabolism. [Read more..](http://amigo.geneontology.org/amigo/term/GO:0008152)
+> A series of processes that forms an integrated mechanism by which a cell or an organism detects the depletion of primary nitrogen source, usually ammonia, and then activates genes to scavenge the last traces of the primary nitrogen source and to transport and metabolize alternative nitrogen sources. The utilization process begins when the cell or organism detects nitrogen levels, includes the activation of genes whose products detect, transport or metabolize nitrogen-containing substances, and ends when nitrogen is incorporated into the cell or organism's metabolism. [Read more..](http://amigo.geneontology.org/amigo/term/GO:0019740)
 
 ||||
 |:---|:---:|:----|
@@ -268,7 +268,7 @@ Remark: The annotations presented in this document are **(Still a Work in Progre
 .
 
 ### Phosphorus Utilization:
-> A series of processes that forms an integrated mechanism by which a cell or an organism detects the depletion of primary phosphorus source and then activates genes to scavenge the last traces of the primary phosphorus source and to transport and metabolize alternative phosphorus sources. The utilization process begins when the cell or organism detects phosphorus levels, includes the phosphorus-containing substances, and ends when phosphorus is incorporated into the cell or organism's metabolism. [Read more..](http://amigo.geneontology.org/amigo/term/GO:0008152)
+> A series of processes that forms an integrated mechanism by which a cell or an organism detects the depletion of primary phosphorus source and then activates genes to scavenge the last traces of the primary phosphorus source and to transport and metabolize alternative phosphorus sources. The utilization process begins when the cell or organism detects phosphorus levels, includes the phosphorus-containing substances, and ends when phosphorus is incorporated into the cell or organism's metabolism. [Read more..](http://amigo.geneontology.org/amigo/term/GO:0006794)
 
 ||||
 |:---|:---:|:----|
@@ -284,7 +284,7 @@ Remark: The annotations presented in this document are **(Still a Work in Progre
 .
 
 ### Process:
-> The. [Read more..](http://amigo.geneontology.org/amigo/term/GO:0008152)
+> The. [Read more..](http://a.a.a)
 
 ||||
 |:---|:---:|:----|
