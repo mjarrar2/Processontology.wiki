@@ -2,7 +2,7 @@ The full annotation of the top levels processes in the Gene Ontology, using the 
 
 Remark: The annotations presented in this document are **(Still a Work in Progress!!)** and subject to change and revision at any time.
 
-![Table](https://drive.google.com/file/d/0B0SySgyheeEaUFk2MXdfQjFBM1U/view?usp=sharing)
+![Table](http://jarrar.info/GPTable1.png)
 .
 
 ### Metabolic Process:
