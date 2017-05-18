@@ -47,8 +47,8 @@ Remark: The annotations presented in this document are **(Still a Work in Progre
 |:---|:---:|:----|
 |**Homeomeric**| No| Not every temporal part of a reproduction (e.g., cell division) alone is a reproduction.|
 |**Cumulative**| No| Two reproduction processes together cannot be a reproduction.|
-|**Telic**| Yes | It ends naturally when the individual is produced/delivered.|
-|**Instantaneous**| Yes | It has a peak moment (when a new individual is produced) at which the process is considered done, and every part this process, before this peak, cannot itself be reproduction. |
+|**Telic**| Yes | It ends naturally when the new individual is produced. Remark that this is a tricky case, as whether Reproduction is Telic or Instantaneous?! This is because the point at which the new individual is produced might be considered a peak phase! However, the reproduction starts when a cell starts to divide and ends when a new individual is produced. Such a process takes time, and if the process is stopped at a time before the production of the new individual, can we say that it was a reproduction process? The answer is Yes, so it is a telic process - not a instantaneous process. For an instantaneous process, the part of the process before the peak phase is not of the same type.#.|
+|**Instantaneous**| No | A reproduction process unfolds over time without having a peak phase or a certain change at which the process is considered to be reproduction and before that is not reproduction.|
 
 .
 
@@ -102,22 +102,22 @@ Remark: The annotations presented in this document are **(Still a Work in Progre
 
 ||||
 |:---|:---:|:----|
-|**Homeomeric**| Yes| Every temporal part of the transportation of a cell into the same/another specific location is a localization!|
-|**Cumulative**| ?! | Two processes of localization/transportation (into a specific location) cannot be summed up to make a localization.|
-|**Telic**| Yes | it ends naturally when a cell is localized at a specific place.|
-|**Instantaneous**| No | A Localization process unfolds over time without having a certain phase at which the process is considered to be Localization and before that is not Localization.|
+|**Homeomeric**| No| There some temporal parts of localization (e.g., checking whether something is at target location) alone, is not itself a localization.|
+|**Cumulative**| No | Two processes of localization cannot be summed up to make a localization?! #|
+|**Telic**| Yes | It ends naturally when a cell is localized at a specific place, and before reaching this end, the previous sub-process are a localization #.|
+|**Instantaneous**| No | A Localization process unfolds over time without having a certain phase at which the process is considered to be Localization and before that is not Localization#.|
 .
 
 ### Single-organism Transport:
-> The directed movement of substances (such as macromolecules, small molecules, ions) into, out of or within a cell, or between cells, or within a multicellular organism by means of some agent such as a transporter or pore, involving a single organism. [Read more..](http://amigo.geneontology.org/amigo/term/GO:0008152)
+> The directed movement of substances (such as macromolecules, small molecules, ions) into, out of or within a cell, or between cells, or within a multicellular organism by means of some agent such as a transporter or pore,   a single organism. [Read more..](http://amigo.geneontology.org/amigo/term/GO:0008152)
 
 ||||
 |:---|:---:|:----|
 |**Homeomeric**| Yes| Every temporal part of the transportation process of an organism into another location is itself a transportation process.|
 |**Cumulative**| Yes| Two transportations of an organism can be combined together to make one transportation.|
-|**Telic**| Yes | It has a natural ending (when something is transported at a location)|
+|**Telic**| Yes | It has a natural ending (when reaching the target location). but reaching the location is a process or a process boundary!! see the note below|
 |**Instantaneous**| No | An Organism Transport process unfolds over time without having a certain phase at which the process is considered to be Transport and before that is not Transport. Every part of it is Transport|
-
+#Note: Although telic processes typically are not homeomeric, but this is an illustration that it is not always the case. The reason is that the ending of the process (reaching the target location) seems a boundary, rather than a process. 
 .
 
 ### Locomotion:
