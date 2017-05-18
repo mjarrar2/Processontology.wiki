@@ -1,6 +1,6 @@
 The full annotation of the top levels processes in the Gene Ontology, using the notions of homeomericity, cumulativity, telicity, and instantaneity.
 
-Remark: This annotations presented in this document is **(Still a Work in Progress!!)**
+Remark: The annotations presented in this document are **(Still a Work in Progress!!)** and subject to change and revision at any time.
 
 .
 
