@@ -117,6 +117,7 @@ Remark: The annotations presented in this document are **(Still a Work in Progre
 |**Cumulative**| Yes| Two transportations of an organism can be combined together to make one transportation.|
 |**Telic**| Yes | It has a natural ending (when reaching the target location). but reaching the location is a process or a process boundary!! see the note below|
 |**Instantaneous**| No | An Organism Transport process unfolds over time without having a certain phase at which the process is considered to be Transport and before that is not Transport. Every part of it is Transport|
+
 #Note: Although telic processes typically are not homeomeric, but this is an illustration that it is not always the case. The reason is that the ending of the process (reaching the target location) seems a boundary, rather than a process. 
 .
 
