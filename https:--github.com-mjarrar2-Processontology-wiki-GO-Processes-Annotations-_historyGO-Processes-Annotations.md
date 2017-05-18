@@ -1,8 +1,8 @@
 The full annotation of the top levels processes in the Gene Ontology, using the notions of homeomericity, cumulativity, telicity, and instantaneity.
 
-Remark: The annotations presented in this document are **(Still a Work in Progress!!)** Not only they are subject to change and revision at any time, but we will be also annotating more processes.
+Remark: The annotations presented in this document are **(Still a Work in Progress!!)** and subject to change and revision at any time.
 
-![assss](http://www.jarrar.info/Photos/photo.jpg)
+![Table](https://drive.google.com/file/d/0B0SySgyheeEaUFk2MXdfQjFBM1U/view?usp=sharing)
 .
 
 ### Metabolic Process:
