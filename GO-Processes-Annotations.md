@@ -1,6 +1,7 @@
 The full annotation of the top levels processes in the Gene Ontology, using the notions of homeomericity, cumulativity, telicity, and instantaneity.
 
-Remark: The annotations presented in this document are **(Still a Work in Progress!!)** and subject to change and revision at any time.
+Remark: The annotations presented in this document are **(Still a Work in Progress!!)** Not only they are subject to change and revision at any time, but we will be also annotating more processes.
+
 
 .
 
@@ -118,7 +119,7 @@ Remark: The annotations presented in this document are **(Still a Work in Progre
 |**Telic**| Yes | It has a natural ending (when reaching the target location). But reaching a target location is a process or a process boundary?!! See the note below.|
 |**Instantaneous**| No | An Organism Transport process unfolds over time without having a certain phase at which the process is considered to be Transport and before that is not Transport. Every part of it is Transport.|
 
-# Note: Although telic processes are typically not homeomeric, but this is an illustration that it is not always the case, or it is not always obvious. The reason is that the ending of the process (reaching the target location) seems a boundary, rather than a process. Thus, if it really a boundary (at zero-time) then the process is homeomeric, otherwise it is not.
+#Note: Although telic processes are typically not homeomeric, but this is an illustration that it is not always the case, or it is not always obvious. The reason is that the ending of the process (reaching the target location) seems a boundary, rather than a process. Thus, if it really a boundary (at zero-time) then the process is homeomeric, otherwise it is not.
 
 .
 
@@ -151,22 +152,21 @@ Remark: The annotations presented in this document are **(Still a Work in Progre
 
 ||||
 |:---|:---:|:----|
-|**Homeomeric**| No| The are some temporal parts of a regulation process (e.g. when starting to increase a rate) is not alone a regulation process.|
-|**Cumulative**| Yes!| The sum of two regulation processes is a regulation process!!.|
-|**Telic**| No?! | Although it naturally ends when a rate/frequency is reached, but it can continue changing the frequency..!!|
-|**Instantaneous**| Yes?! | It has a peak phase (when the targeted frequency rate is reached), and all parts before this phase are themselves regulations?!|
-
+|**Homeomeric**| No | The are some temporal parts of a regulation process (e.g. when starting to increase a rate) is not alone a regulation process.|
+|**Cumulative**| Yes | The sum of two regulation processes is a regulation process!!.|
+|**Telic**| No | Although it should naturally end when a rate/frequency is reached, but in a biological system the process is meant to be a continues process - to keep montering and modulating.|
+|**Instantaneous**| No | There are no peak phases at which the process is Regulation and before that is not Regulation|
 .
 
 ### Cell Killing:
-> Any process in an organism that results in the killing of its own cells or those of another organism, including in some cases the death of the other organism. [Read more..](http://amigo.geneontology.org/amigo/term/GO:0008152)
+> Any process in an organism that results in the killing of its own cells or those of another organism, including in some cases the death of the other organism. Killing here refers to the induction of death in one cell by another cell, not cell-autonomous death due to internal or other environmental conditions. [Read more..](http://amigo.geneontology.org/amigo/term/GO:0001906)
 
 ||||
 |:---|:---:|:----|
-|**Homeomeric**| No| Not every temporal part of a cell killing process (e.g. when starting to produce a cytotoxic material) is not alone a cell killing process.|
-|**Cumulative**| No!| Two cell killings are two killings, they cannot be summed up to a killing. Nevertheless, the intended Killing is meant to be the killing of many cells, not one cell, and not all cells!|
-|**Telic**| Yes! | although it naturally ends when a cell dies, but maybe the process  means killing a portion of cells?!! |
-|**Instantaneous**| Yes | It has a peak moment (the death phase) at which the process is considered killing, and before this phase the process is not killing|
+|**Homeomeric**| No| Not every temporal part of a cell killing (e.g. when starting to produce a cytotoxic material) is not alone a cell killing process.|
+|**Cumulative**| No| Two cell killings are two killings, they cannot be summed up to a killing. However, if Cell Killing is meant to be the killing of many cells (e.g., killing all/most bacteria in my body, not killing one single cell), then the process is Cumulative, because the killing of 1500 bacteria cells and the killing of 200 cells are together a cell killing!!#|
+|**Telic**| Yes | It naturally ends when a (cell dies). Also, in case the process means (killing many cells) it naturally ends when most of the cells die. Notice that a cytotoxic material might be produced on virus in order to kill it but this virus does not die, the process can be still called killing even the death does not happen.|
+|**Instantaneous**| No | It has no peak phase at which the process is considered killing and before that is not killing. Notice the (the death phase of cell) is not a peak phase, it is only an ending. The temporal parts of a killing (before a death) are killing. |
 
 .
 
@@ -188,10 +188,10 @@ Remark: The annotations presented in this document are **(Still a Work in Progre
 
 ||||
 |:---|:---:|:----|
-|**Homeomeric**| No?!| It depends on the response, some responses are be homeomeric (e.g. moving a hand), others are not (itch)! |
-|**Cumulative**| No?!| A response and another response are two responses, and they do not together make one (e.g., longer) response!|
+|**Homeomeric**| No!| It depends on the response, some responses are be homeomeric (e.g. moving a hand), others are not (e.g., itching)!!|
+|**Cumulative**| Yes!| A response and another response are two responses, and they do not together make one response, however in case they are responses to the same exact stimulus process then both can be one (e.g., longer, or complex) response!!|
 |**Telic**| Yes | It has a natural ending (when a "change in state" happens).|
-|**Instantaneous**| No?! | A Response to Stimulus unfolds over time without having a certain phase at which it is considered to be done (i.e., a response) and before that is not response. |
+|**Instantaneous**| No | A Response to Stimulus unfolds over time without having a certain phase at which it is considered to be done (i.e., a response) and before that is not response. |
 
 .
 
@@ -200,10 +200,10 @@ Remark: The annotations presented in this document are **(Still a Work in Progre
 
 ||||
 |:---|:---:|:----|
-|**Homeomeric**| No?!| It depends on the response, some responses are be homeomeric (e.g. moving a hand), others are not (itch)!|
+|**Homeomeric**| No!| It depends on the response, some responses are be homeomeric (e.g. moving a hand), others are not (e.g., itching)!!|
 |**Cumulative**| Yes!| Two behavioral processes (e.g., speaking loudly) together are a behavior!!|
 |**Telic**| Yes | It has a natural ending (when a "change in state" happens).|
-|**Instantaneous**| No?! | A Behavior unfolds over time without having a certain phase at which it is considered to be done (i.e., a Behavior) and before that is not Behavior. |
+|**Instantaneous**| No | A Behavior unfolds over time without having a certain phase at which it is considered to be done (i.e., a Behavior) and before that is not Behavior. |
 
 .
 
@@ -224,10 +224,10 @@ Remark: The annotations presented in this document are **(Still a Work in Progre
 
 ||||
 |:---|:---:|:----|
-|**Homeomeric**| Yes| Every part of such a feeding process is a feeding process. Imagine an insect coming to your skin, her feeding from your blood starts when she starts sucking your blood and ends when she stope sucking, and so every temporal part of sucking is sucking. |
-|**Cumulative**| Yes?| Two such feedings processes (e.g., an insect sucking blood from me) together are a feeding process!!|
+|**Homeomeric**| Yes| Every part of such a feeding process is a feeding process. Imagine an insect coming to your skin, her feeding from your blood starts when she starts sucking your blood and ends when she stope sucking, and so every temporal part of sucking (i.e., feeding) is sucking. |
+|**Cumulative**| Yes| Two such feedings processes (e.g., an insect sucking blood from me) together are a feeding process!!|
 |**Telic**| No | No natural ending, it can continue forever.|
-|**Instantaneous**| No | Such a Feeding process unfolds over time without having a certain phase at which it is considered to be done (i.e., Feeding) and before that is not Feeding. |
+|**Instantaneous**| No | Such a Feeding process unfolds over time without having a certain phase at which it is considered to be done (i.e., Feeding) and before that is not Feeding.|
 
 .
 
